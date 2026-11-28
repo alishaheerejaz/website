@@ -1,0 +1,29 @@
+# Ali Shaheer Ejaz
+
+> Staff & Lead Backend Engineer, Solutions & Integration Architect, and Applied AI Practitioner based in Abu Dhabi, UAE, with 15+ years of production software engineering experience.
+
+## Canonical Identity
+- Full Name: Ali Shaheer Ejaz (also known as Ali Ejaz)
+- Location: Abu Dhabi, United Arab Emirates
+- Current Role: Associate Lead Online Programmer at Ubisoft Abu Dhabi
+- Education: Bachelor of Software Engineering, University of Karachi
+- Target Roles: Engineering Lead, Staff Software Engineer, Backend Engineer, Platform Engineer, Solutions Architect, Integration Lead, AI Solutions Architect, Forward Deployed Engineer
+- Contact: alishaheerejaz@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alishaheerejaz/
+- GitHub: https://github.com/alishaheerejaz
+- Medium: https://medium.com/@alishaheerejaz
+- Newsletter: Leveling Up Together
+
+## Core Engineering Capabilities
+- Backend & Platform Systems: High-concurrency live services, account & identity modernization, backward-compatible API design, internal operational tooling, CI/CD reliability.
+- Payments & Enterprise Integrations: Web payment modernization, refund automation, third-party offer-wall & reward integrations, idempotent webhook processing, anti-abuse and risk controls.
+- Applied AI & Product Delivery: Single vs. multi-agent architecture, human-in-the-loop approval gates, LLM token/payload optimization, AI-assisted engineering workflows (Claude Code, Codex, GitHub Copilot), and end-to-end 0-to-1 product delivery.
+- Technical Stack: Python, FastAPI, Node.js, PHP, Laravel, Go, C#, C++, AWS, PostgreSQL, MariaDB, Redis, Jenkins.
+
+## Key Case Studies & Writing
+- [Growtopia Account Experience](https://www.alisejaz.com/work/growtopia-production-engineering/): Backward-compatible identity modernization and guest account linking in a long-running live game.
+- [Web Payment Modernization](https://www.alisejaz.com/work/payments-and-trust/): Upgrading payment integration boundaries while preserving familiar checkout behavior.
+- [Third-Party Integration Playbook](https://www.alisejaz.com/work/integration-engineering/): Engineering patterns for callback authenticity, idempotency, retries, and reconciliation.
+- [Advertising Reward Integrations](https://www.alisejaz.com/work/offerwall-reward-integrations/): Server-side multi-partner reward integrations for live services.
+- [iSayara Product Engineering](https://www.alisejaz.com/work/isayara-product-engineering/): Independent Python/FastAPI privacy-first vehicle QR notification platform (https://www.isayara.com/).
+- [Leveling Up Together Writing Archive](https://www.alisejaz.com/writing/): Articles on harness engineering, AI agent architecture, local LLMs, and token economics.
