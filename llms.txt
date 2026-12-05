@@ -27,3 +27,4 @@
 - [Advertising Reward Integrations](https://www.alisejaz.com/work/offerwall-reward-integrations/): Server-side multi-partner reward integrations for live services.
 - [iSayara Product Engineering](https://www.alisejaz.com/work/isayara-product-engineering/): Independent Python/FastAPI privacy-first vehicle QR notification platform (https://www.isayara.com/).
 - [Leveling Up Together Writing Archive](https://www.alisejaz.com/writing/): Articles on harness engineering, AI agent architecture, local LLMs, and token economics.
+- [ShareSafe](https://www.alisejaz.com/work/sharesafe/): Independent open-source Chrome extension for cleaning spreadsheets before sharing. Keep, remove or replace columns with fake data; processing stays on the user's device. [Chrome Web Store](https://chromewebstore.google.com/detail/sharesafe/fafnfpdacilknllnaagbekdngajfgine) · [Source code](https://github.com/alishaheerejaz/ShareSafe).

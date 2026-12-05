@@ -73,3 +73,10 @@
 @media(max-width:850px){.v9-product-panel{grid-template-columns:1fr}.v9-product-flow{border-left:0;border-top:1px solid #365b51}.v9-ai-layers{grid-template-columns:1fr 1fr}.v9-ai-layer:last-child{grid-column:1/-1}.v9-meta-strip{grid-template-columns:1fr 1fr}.v9-meta-strip>div:nth-child(3){border-left:0;border-top:1px solid #35514e}.v9-meta-strip>div:nth-child(4){border-top:1px solid #35514e}}
 @media(max-width:640px){.v9-projects{grid-template-columns:1fr}.v9-projects .project:last-child{grid-column:auto;min-height:325px}.v9-employer-intro{padding:21px}.v9-product-main{padding:26px 22px}.v9-product-flow{padding:23px}.v9-product-foot{grid-template-columns:1fr}.v9-product-foot>div+div{border-left:0;border-top:1px solid #2d514a}.v9-ai-layers{grid-template-columns:1fr}.v9-ai-layer:last-child{grid-column:auto}.v9-decisions{grid-template-columns:1fr}.v9-ownership{grid-template-columns:1fr}.v9-demo-grid{padding:12px;grid-template-columns:1fr;gap:12px}.v9-demo-phone{min-height:285px;padding:21px}.v9-meta-strip>div{padding:14px}.v9-meta-strip strong{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.v9-demo-btn:hover,.v9-owner-actions button:hover{transform:none}}
+
+/* Store screenshot shared by the ShareSafe feature and project page. */
+.sharesafe-screenshot{margin:28px 0 30px;min-width:0}
+.sharesafe-screenshot>a{display:block;border:1px solid #365b51;border-radius:18px;overflow:hidden}
+.sharesafe-screenshot img{display:block;width:100%;height:auto}
+.sharesafe-screenshot figcaption{margin-top:10px;color:#acbfbd;font-size:.875rem;line-height:1.6}
+.sharesafe-screenshot figcaption a{color:#c8ff77;text-decoration:underline;text-underline-offset:3px}
