@@ -4,9 +4,9 @@
   "@type": "ProfilePage",
   "@id": "https://www.alisejaz.com/#profile",
   "url": "https://www.alisejaz.com/",
-  "name": "Ali Shaheer Ejaz — Staff & Lead Backend, Integration & AI Solutions Architect",
-  "description": "Engineering portfolio of Ali Shaheer Ejaz: 15+ years leading backend platforms, distributed systems, payment & partner integrations, and applied AI architecture in Abu Dhabi.",
-  "dateModified": "2026-11-23",
+  "name": "Ali Shaheer Ejaz — Backend, Platform & Applied AI",
+  "description": "Ali Shaheer Ejaz: 15+ years in backend platforms, payments, advertising monetization and enterprise applications, plus independent products and developing applied AI expertise.",
+  "dateModified": "2026-12-14",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://www.alisejaz.com/#ali",
@@ -14,16 +14,7 @@
     "alternateName": "Ali Ejaz",
     "url": "https://www.alisejaz.com/",
     "email": "mailto:alishaheerejaz@gmail.com",
-    "jobTitle": [
-      "Associate Lead Online Programmer",
-      "Staff Software Engineer",
-      "Engineering Lead",
-      "Backend & Platform Engineer",
-      "Solutions Architect",
-      "Integration Lead",
-      "AI Solutions Architect",
-      "Forward Deployed Engineer"
-    ],
+    "jobTitle": "Associate Lead Online Programmer",
     "worksFor": {
       "@type": "Organization",
       "name": "Ubisoft Abu Dhabi",
@@ -47,13 +38,19 @@
       "Distributed Systems",
       "Solutions Architecture",
       "Enterprise Integrations",
+      "Advertising Technology",
+      "Rewarded Advertising",
+      "Offerwall Integrations",
+      "Monetization Engineering",
+      "Replay Attack Prevention",
+      "Reward Integrity",
       "Payment Integrations",
       "Idempotency and Webhook Security",
       "Fraud and Abuse Prevention",
       "Live-Service Game Infrastructure",
-      "Applied AI Architecture",
-      "Multi-Agent and Human-in-the-Loop Systems",
-      "Forward Deployed Engineering",
+      "Applied AI Development and Evaluation",
+      "AI-assisted Software Engineering",
+      "Product Discovery",
       "Python",
       "FastAPI",
       "Node.js",
@@ -96,7 +93,7 @@
     {
       "@type": "TechArticle",
       "url": "https://www.alisejaz.com/work/offerwall-reward-integrations/",
-      "name": "Integrating Third-Party Advertising Reward Services"
+      "name": "Engineering Secure Rewarded Advertising Systems"
     },
     {
       "@type": "TechArticle",

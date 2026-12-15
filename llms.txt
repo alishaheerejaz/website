@@ -1,13 +1,13 @@
 # Ali Shaheer Ejaz
 
-> Staff & Lead Backend Engineer, Solutions & Integration Architect, and Applied AI Practitioner based in Abu Dhabi, UAE, with 15+ years of production software engineering experience.
+> Associate Lead Online Programmer at Ubisoft, based in Abu Dhabi, UAE, with 15+ years of production software engineering experience across backend platforms, payments, monetization and internal business applications.
 
 ## Canonical Identity
 - Full Name: Ali Shaheer Ejaz (also known as Ali Ejaz)
 - Location: Abu Dhabi, United Arab Emirates
 - Current Role: Associate Lead Online Programmer at Ubisoft Abu Dhabi
 - Education: Bachelor of Software Engineering, University of Karachi
-- Target Roles: Engineering Lead, Staff Software Engineer, Backend Engineer, Platform Engineer, Solutions Architect, Integration Lead, AI Solutions Architect, Forward Deployed Engineer
+- Engineering Focus: Production reliability, transaction integrity, enterprise workflow automation, independent product delivery and developing applied AI expertise
 - Contact: alishaheerejaz@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alishaheerejaz/
 - GitHub: https://github.com/alishaheerejaz
@@ -17,14 +17,14 @@
 ## Core Engineering Capabilities
 - Backend & Platform Systems: High-concurrency live services, account & identity modernization, backward-compatible API design, internal operational tooling, CI/CD reliability.
 - Payments & Enterprise Integrations: Web payment modernization, refund automation, third-party offer-wall & reward integrations, idempotent webhook processing, anti-abuse and risk controls.
-- Applied AI & Product Delivery: Single vs. multi-agent architecture, human-in-the-loop approval gates, LLM token/payload optimization, AI-assisted engineering workflows (Claude Code, Codex, GitHub Copilot), and end-to-end 0-to-1 product delivery.
+- Applied AI & Product Delivery: Development and testing of local-model applications with privacy, structured outputs and evidence validation; AI-assisted engineering workflows (Claude Code, Codex, GitHub Copilot). Independent product discovery, launch and feedback-driven iteration.
 - Technical Stack: Python, FastAPI, Node.js, PHP, Laravel, Go, C#, C++, AWS, PostgreSQL, MariaDB, Redis, Jenkins.
 
 ## Key Case Studies & Writing
-- [Growtopia Account Experience](https://www.alisejaz.com/work/growtopia-production-engineering/): Backward-compatible identity modernization and guest account linking in a long-running live game.
-- [Web Payment Modernization](https://www.alisejaz.com/work/payments-and-trust/): Upgrading payment integration boundaries while preserving familiar checkout behavior.
+- [Growtopia Account Experience](https://www.alisejaz.com/work/growtopia-production-engineering/): Authentication modernization and abuse prevention, reducing account-related server workload while preserving player progress.
+- [Web Payment Modernization](https://www.alisejaz.com/work/payments-and-trust/): Expanding purchasing options, modernizing PayPal without a client update and protecting payment integrity.
 - [Third-Party Integration Playbook](https://www.alisejaz.com/work/integration-engineering/): Engineering patterns for callback authenticity, idempotency, retries, and reconciliation.
-- [Advertising Reward Integrations](https://www.alisejaz.com/work/offerwall-reward-integrations/): Server-side multi-partner reward integrations for live services.
+- [Secure Rewarded Advertising Systems](https://www.alisejaz.com/work/payments-and-trust/#partner-rewards): Growtopia server-side rewarded advertising, offerwalls and in-game advertising integration experience, with replay protection and reward integrity. Experience includes MyChips, Tapjoy and Anzu; Xsolla is part of broader monetization and server-side integration work.
 - [iSayara Product Engineering](https://www.alisejaz.com/work/isayara-product-engineering/): Independent Python/FastAPI privacy-first vehicle QR notification platform (https://www.isayara.com/).
 - [Leveling Up Together Writing Archive](https://www.alisejaz.com/writing/): Articles on harness engineering, AI agent architecture, local LLMs, and token economics.
 - [ShareSafe](https://www.alisejaz.com/work/sharesafe/): Independent open-source Chrome extension for cleaning spreadsheets before sharing. Keep, remove or replace columns with fake data; processing stays on the user's device. [Chrome Web Store](https://chromewebstore.google.com/detail/sharesafe/fafnfpdacilknllnaagbekdngajfgine) · [Source code](https://github.com/alishaheerejaz/ShareSafe).
