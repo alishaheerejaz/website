@@ -1,30 +1,13 @@
 # Ali Shaheer Ejaz
 
-> Associate Lead Online Programmer at Ubisoft, based in Abu Dhabi, UAE, with 15+ years of production software engineering experience across backend platforms, payments, monetization and internal business applications.
+> Backend and platform engineer with 15+ years of experience. Associate Lead Online Programmer at Ubisoft; independent product builder and author of Leveling Up Together.
 
-## Canonical Identity
-- Full Name: Ali Shaheer Ejaz (also known as Ali Ejaz)
-- Location: Abu Dhabi, United Arab Emirates
-- Current Role: Associate Lead Online Programmer at Ubisoft Abu Dhabi
-- Education: Bachelor of Software Engineering, University of Karachi
-- Engineering Focus: Production reliability, transaction integrity, enterprise workflow automation, independent product delivery and developing applied AI expertise
-- Contact: alishaheerejaz@gmail.com
-- LinkedIn: https://www.linkedin.com/in/alishaheerejaz/
-- GitHub: https://github.com/alishaheerejaz
-- Medium: https://medium.com/@alishaheerejaz
-- Newsletter: Leveling Up Together
-
-## Core Engineering Capabilities
-- Backend & Platform Systems: High-concurrency live services, account & identity modernization, backward-compatible API design, internal operational tooling, CI/CD reliability.
-- Payments & Enterprise Integrations: Web payment modernization, refund automation, third-party offer-wall & reward integrations, idempotent webhook processing, anti-abuse and risk controls.
-- Applied AI & Product Delivery: Development and testing of local-model applications with privacy, structured outputs and evidence validation; AI-assisted engineering workflows (Claude Code, Codex, GitHub Copilot). Independent product discovery, launch and feedback-driven iteration.
-- Technical Stack: Python, FastAPI, Node.js, PHP, Laravel, Go, C#, C++, AWS, PostgreSQL, MariaDB, Redis, Jenkins.
-
-## Key Case Studies & Writing
-- [Growtopia Account Experience](https://www.alisejaz.com/work/growtopia-production-engineering/): Authentication modernization and abuse prevention, reducing account-related server workload while preserving player progress.
-- [Web Payment Modernization](https://www.alisejaz.com/work/payments-and-trust/): Expanding purchasing options, modernizing PayPal without a client update and protecting payment integrity.
-- [Third-Party Integration Playbook](https://www.alisejaz.com/work/integration-engineering/): Engineering patterns for callback authenticity, idempotency, retries, and reconciliation.
-- [Secure Rewarded Advertising Systems](https://www.alisejaz.com/work/payments-and-trust/#partner-rewards): Growtopia server-side rewarded advertising, offerwalls and in-game advertising integration experience, with replay protection and reward integrity. Experience includes MyChips, Tapjoy and Anzu; Xsolla is part of broader monetization and server-side integration work.
-- [iSayara Product Engineering](https://www.alisejaz.com/work/isayara-product-engineering/): Independent Python/FastAPI privacy-first vehicle QR notification platform (https://www.isayara.com/).
-- [Leveling Up Together Writing Archive](https://www.alisejaz.com/writing/): Articles on harness engineering, AI agent architecture, local LLMs, and token economics.
-- [ShareSafe](https://www.alisejaz.com/work/sharesafe/): Independent open-source Chrome extension for cleaning spreadsheets before sharing. Keep, remove or replace columns with fake data; processing stays on the user's device. [Chrome Web Store](https://chromewebstore.google.com/detail/sharesafe/fafnfpdacilknllnaagbekdngajfgine) · [Source code](https://github.com/alishaheerejaz/ShareSafe).
+- [Selected work](https://www.alisejaz.com/work/)
+- [Account modernization](https://www.alisejaz.com/work/growtopia-production-engineering/)
+- [Payments and player rewards](https://www.alisejaz.com/work/payments-and-trust/)
+- [Rewarded advertising](https://www.alisejaz.com/work/payments-and-trust/#partner-rewards)
+- [iSayara](https://www.alisejaz.com/work/isayara-product-engineering/)
+- [ShareSafe](https://www.alisejaz.com/work/sharesafe/)
+- [Applied AI learning](https://www.alisejaz.com/journey/applied-ai/)
+- [Leveling Up Together](https://www.alisejaz.com/writing/)
+- [Structured profile data](https://www.alisejaz.com/json-ld.json)

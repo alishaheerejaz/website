@@ -1,3 +1,14 @@
 RewriteEngine On
-RewriteCond %{HTTP_HOST} ^www\.alisejaz\.com$ [NC]
-RewriteRule ^ https://alisejaz.com%{REQUEST_URI} [R=301,L]
+
+# Permanent legacy moves target the canonical host directly.
+RewriteRule ^json\.txt$ https://www.alisejaz.com/json-ld.json [R=301,L]
+RewriteRule ^work/offerwall-reward-integrations(?:/index\.html|/)?$ https://www.alisejaz.com/work/payments-and-trust/ [R=301,L]
+
+# Match the canonical URLs used throughout the portfolio.
+RewriteCond %{HTTP_HOST} ^alisejaz\.com$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.alisejaz.com%{REQUEST_URI} [R=301,L]
+
+<Files "json-ld.json">
+    ForceType application/json
+</Files>
